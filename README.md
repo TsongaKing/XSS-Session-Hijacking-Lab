@@ -17,15 +17,14 @@ JavaScript payload crafting
 Session hijacking using cookies
 Same-Origin Policy (SOP)
 Cross-Origin Resource Sharing (CORS)
-
 ⚙️ Tools & Technologies
 Kali Linux (Virtual Machine)
 Python HTTP Server (python3 -m http.server)
 Web Browser Developer Tools (Chrome/Firefox)
 JavaScript (for payload creation)
 Custom vulnerable web application (lab environment)
-
 🧪 Practical Approach
+
 During the lab, I:
 
 Identified user input fields vulnerable to Stored XSS
@@ -44,20 +43,17 @@ Apply proper output encoding (HTML, JavaScript, URL encoding)
 Enforce server-side input validation (never rely on client-side validation)
 Use secure session management practices (short session lifetime, regeneration)
 Integrate security testing into CI/CD pipelines (SAST/DAST tools)
-
 💡 Key Learnings
 XSS executes in the victim’s browser, allowing attackers to bypass the Same-Origin Policy
 Improper input validation and lack of output encoding are major causes of XSS vulnerabilities
 Session cookies are highly sensitive and must be properly secured
 Even simple payloads can lead to serious impacts such as account takeover
 Browser security mechanisms like SOP and CORS can be bypassed through client-side vulnerabilities
-
 🚧 Challenges Faced
 Debugging incorrect JavaScript payload syntax
 Understanding why some captured sessions did not grant elevated access
 Working with browser storage and cookie handling across different domains
 Ensuring correct payload execution within different HTML contexts
-
 🚀 Future Improvements
 Explore DOM-based XSS in more depth
 Practice advanced exploitation using:
@@ -65,7 +61,7 @@ PortSwigger Web Security Academy
 DVWA (Damn Vulnerable Web Application)
 Automate testing of XSS payloads
 Study secure coding practices to prevent web vulnerabilities
-
 🎯 Conclusion
+
 This lab provided hands-on experience with realistic web application vulnerabilities, reinforcing both offensive and defensive security concepts. 
 It strengthened my understanding of how client-side attacks work and how critical proper input validation and session protection are in modern web applications.
